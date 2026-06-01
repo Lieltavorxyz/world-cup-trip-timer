@@ -1,4 +1,4 @@
-const TARGET = new Date('2026-06-11T00:00:00');
+const TARGET = new Date('2026-06-11T16:00:00');
 
 function pad(n) {
   return String(n).padStart(2, '0');
